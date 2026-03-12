@@ -5,17 +5,17 @@ annotate service.Employee with @(
         Data : [
             {
                 $Type : 'UI.DataField',
-                Label : 'id',
+                Label : 'User ID',
                 Value : id,
             },
             {
                 $Type : 'UI.DataField',
-                Label : 'name',
+                Label : 'Name of User',
                 Value : name,
             },
             {
                 $Type : 'UI.DataField',
-                Label : 'Address_id',
+                Label : 'Permanent Address',
                 Value : Address_id,
             },
         ],
@@ -31,17 +31,17 @@ annotate service.Employee with @(
     UI.LineItem : [
         {
             $Type : 'UI.DataField',
-            Label : 'id',
+            Label : 'User ID',
             Value : id,
         },
         {
             $Type : 'UI.DataField',
-            Label : 'name',
+            Label : 'Name of User',
             Value : name,
         },
         {
             $Type : 'UI.DataField',
-            Label : 'Address_id',
+            Label : 'Permanent Address',
             Value : Address_id,
         },
     ],
